@@ -1,31 +1,31 @@
-# Весы
+# Balance Scale
 
 <img src="asset/example.gif" alt="example of app" height="300"/>
 
-## Установка модулей
+## Install dependencies
 
 ```
 yarn
 ```
 
-## Запуск в dev-режиме
+## Run the development server
 
 ```
 yarn dev
 ```
 
-Приложение будет доступно по адресу **http://localhost:5173**
+Open **http://localhost:5173** to view the app.
 
-## Сборка и предварительный просмотр
+## Build and preview
 
 ```
 yarn build
 yarn preview
 ```
 
-Приложение будет доступно по адресы **http://localhost:4173**
+Open **http://localhost:4173** to preview the build.
 
-## Генерация документации
+## Generate documentation
 
 ```
 yarn doc
